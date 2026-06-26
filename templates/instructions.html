@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}{{ test.title }} - Instructions{% endblock %}
+
+{% block content %}
+<div class="container">
+  <div class="modal-card">
+    <div class="left-col">
+      <div class="test-name">Test Name: <b>{{ test.title }}</b></div>
+      <h3>INSTRUCTIONS:-</h3>
+      <ul>
+        <li>Total Questions: <span class="red">{{ test.total_questions }} MCQ</span></li>
+        <li>Total Time: <span class="red">{{ test.time_minutes }} Minutes</span></li>
+        <li><span class="red">Note:</span> After answering all the questions, click on Exam Finished</li>
+      </ul>
+      <div class="goodluck">*************** GOOD LUCK ***************</div>
+    </div>
+
+    <div class="start-block">
+      <form method="POST" action="{{ url_for('start_test', test_id=test.id) }}">
+        <input type="text" name="name" class="name-input" placeholder="Enter your name" maxlength="40" required>
+        <br>
+        <button type="submit" class="btn btn-orange">Start Exam</button>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}

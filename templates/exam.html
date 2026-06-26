@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+{% block title %}{{ title }} - Q{{ q_index + 1 }}{% endblock %}
+
+{% block content %}
+<div class="exam-wrap">
+  <form method="POST" action="{{ url_for('save_answer', test_id=test_id) }}" id="examForm">
+    <input type="hidden" name="question_id" value="{{ current_q.id }}">
+    <input type="hidden" name="action" id="actionField" value="save_next">
+
+    <div class="exam-grid">
+      <!-- LEFT -->
+      <div class="exam-main">
+        <div class="exam-id-header">
+          <div class="exam-logo">
+            <small>NIELIT</small>
+            <span class="lvl">O LEVEL</span>
+          </div>
+          <div class="exam-id-meta">
+            <span class="k">Exam Name:</span><span class="v">{{ title }}</span>
+            <span class="k">Login ID:</span><span class="v blue">{{ login_id }}</span>
+            <span class="k">Name:</span><span class="v">{{ name }}</span>
+            <span class="k">Language:</span><span class="v blue">ENGLISH</span>
+          </div>
+          <img class="exam-avatar" src="{{ url_for('static', filename='img/nielit.png') }}" alt="NIELIT logo">
+        </div>
+
+        <div class="info-bar">
+          <div>QN. {{ q_index + 1 }}</div>
+          <div>Total Marks: {{ total_marks }}</div>
+          <div>Total Time: {{ time_minutes }} Min</div>
+          <div class="remaining">Remaining: <span id="timer" data-remaining="{{ remaining_seconds }}">00:00</span></div>
+          <div>Mark: {{ marks_per_question }}</div>
+        </div>
+
+        <div class="question-area">
+          <div class="q-text">{{ current_q.question }}</div>
+          <div class="option-list">
+            {% for opt in current_q.options %}
+            <label class="option-row">
+              <input type="radio" name="option" value="{{ loop.index0 }}" {% if selected == loop.index0 %}checked{% endif %}>
+              <span class="letter">({{ "ABCD"[loop.index0] }})</span>
+              <span>{{ opt }}</span>
+            </label>
+            {% endfor %}
+          </div>
+        </div>
+
+        <div class="exam-actions">
+          <button type="submit" class="btn btn-ghost" onclick="setAction('prev')" {% if q_index == 0 %}disabled{% endif %}>&larr; Previous</button>
+          <button type="submit" class="btn btn-green" onclick="setAction('save_next')">Submit Answer</button>
+          <button type="submit" class="btn btn-red" onclick="setAction('clear')">Reset Answer</button>
+        </div>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="exam-side">
+        <button type="button" class="finish-btn" onclick="confirmFinish()">Exam Finished</button>
+
+        <div class="side-title">Question Status</div>
+        <div class="status-rows">
+          <div class="srow">
+            <span>Attempted</span>
+            <span class="mid"><i class="swatch green"></i></span>
+            <span class="count">{{ attempted_count }}</span>
+          </div>
+          <div class="srow">
+            <span>Not Attempted</span>
+            <span class="mid"><i class="swatch sq red"></i></span>
+            <span class="count">{{ not_attempted_count }}</span>
+          </div>
+          <div class="srow">
+            <span>Current</span>
+            <span class="mid"><i class="swatch sq yellow"></i></span>
+            <span class="count">1</span>
+          </div>
+        </div>
+
+        <div class="side-title">Choose Question</div>
+        <div class="choose-grid">
+          {% for n in nav_status %}
+          <button type="submit" class="{{ n.status }}" onclick="setAction('goto:{{ n.index }}')">{{ n.label }}</button>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </form>
+
+  <form method="POST" action="{{ url_for('submit_test', test_id=test_id) }}" id="submitForm"></form>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/exam.js') }}"></script>
+{% endblock %}

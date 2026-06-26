@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block title %}{{ res.title }} - Result{% endblock %}
+
+{% block content %}
+<div class="result-banner">🎉 Your Result 🎉</div>
+
+<div class="result-card">
+  <div class="grade">{{ res.grade }}</div>
+  <h2 style="margin:6px 0;">{{ res.title }}</h2>
+  <div class="who">{{ res.name }} &middot; Login ID: {{ res.login_id }}</div>
+
+  <div class="result-stats">
+    <div><span>{{ res.score }}/{{ res.max_score }}</span><label>Score</label></div>
+    <div><span>{{ res.percentage }}%</span><label>Percentage</label></div>
+    <div class="s-correct"><span>{{ res.correct }}</span><label>Correct</label></div>
+    <div class="s-wrong"><span>{{ res.wrong }}</span><label>Wrong</label></div>
+    <div class="s-skip"><span>{{ res.skipped }}</span><label>Skipped</label></div>
+    <div><span>{{ res.time_taken_display }}</span><label>Time Taken</label></div>
+  </div>
+</div>
+
+<div class="result-actions">
+  <button class="btn btn-blue" onclick="document.getElementById('review').scrollIntoView({behavior:'smooth'})">See Answer Review</button>
+  <form method="POST" action="{{ url_for('retake', test_id=test_id) }}" style="display:inline;">
+    <button type="submit" class="btn btn-orange">Retake Test</button>
+  </form>
+  <a href="{{ url_for('home') }}" class="btn btn-ghost">All Tests</a>
+</div>
+
+<div class="review-list" id="review">
+  {% for item in res.review %}
+  <div class="review-item {% if not item.attempted %}skipped{% elif not item.is_correct %}wrong{% endif %}">
+    <div class="q-no">Question {{ loop.index }}</div>
+    <div class="q-text">{{ item.question }}</div>
+    {% for opt in item.options %}
+      {% if loop.index0 == item.correct_index %}
+        <div class="opt correct">({{ "ABCD"[loop.index0] }}) {{ opt }} ✓ Correct Answer</div>
+      {% elif loop.index0 == item.given %}
+        <div class="opt your-wrong">({{ "ABCD"[loop.index0] }}) {{ opt }} — Your Answer</div>
+      {% else %}
+        <div class="opt">({{ "ABCD"[loop.index0] }}) {{ opt }}</div>
+      {% endif %}
+    {% endfor %}
+    {% if not item.attempted %}<div class="skip-tag">Not attempted</div>{% endif %}
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

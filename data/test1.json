@@ -1,0 +1,1107 @@
+{
+  "title": "Python Mock Test 1 (Foundation)",
+  "time_minutes": 90,
+  "marks_per_question": 1,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which symbol begins a single-line comment in Python?",
+      "options": [
+        "#",
+        "//",
+        "--",
+        "/*"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 2,
+      "question": "Which is the correct way to print text in Python?",
+      "options": [
+        "echo 'Hello'",
+        "print('Hello')",
+        "printf('Hello')",
+        "Print['Hello']"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 3,
+      "question": "Which symbol is used to assign a value to a variable?",
+      "options": [
+        "=",
+        "<-",
+        ":=",
+        "=="
+      ],
+      "answer": 0
+    },
+    {
+      "id": 4,
+      "question": "What is the data type of 5?",
+      "options": [
+        "str",
+        "bool",
+        "int",
+        "float"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 5,
+      "question": "What is the data type of 5.0?",
+      "options": [
+        "int",
+        "bool",
+        "float",
+        "str"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 6,
+      "question": "What is the data type of 'hello'?",
+      "options": [
+        "text",
+        "int",
+        "char",
+        "str"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 7,
+      "question": "What is the data type of True?",
+      "options": [
+        "int",
+        "bool",
+        "str",
+        "yes"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 8,
+      "question": "What is the output of print(2 + 3)?",
+      "options": [
+        "23",
+        "Error",
+        "6",
+        "5"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 9,
+      "question": "What is the output of print(2 ** 3)?",
+      "options": [
+        "6",
+        "9",
+        "5",
+        "8"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 10,
+      "question": "What is the output of print(10 % 3)?",
+      "options": [
+        "10",
+        "1",
+        "0",
+        "3"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 11,
+      "question": "What is the output of print(7 // 2)?",
+      "options": [
+        "3",
+        "4",
+        "3.5",
+        "2"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 12,
+      "question": "What is the output of print('Hi' + 'There')?",
+      "options": [
+        "Error",
+        "HiThere",
+        "HiThere ",
+        "Hi There"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 13,
+      "question": "What is the output of print('ab' * 3)?",
+      "options": [
+        "Error",
+        "ababab",
+        "ab3",
+        "abababab"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 14,
+      "question": "Which function converts a string to an integer?",
+      "options": [
+        "bool()",
+        "float()",
+        "str()",
+        "int()"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 15,
+      "question": "Which function converts a number to a string?",
+      "options": [
+        "int()",
+        "str()",
+        "chr()",
+        "ord()"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 16,
+      "question": "What does input() return by default?",
+      "options": [
+        "bool",
+        "str",
+        "int",
+        "float"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 17,
+      "question": "Which of these is a valid variable name?",
+      "options": [
+        "2var",
+        "my var",
+        "my_var",
+        "my-var"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 18,
+      "question": "Are Python variable names case-sensitive?",
+      "options": [
+        "Only for numbers",
+        "Only inside functions",
+        "No",
+        "Yes"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 19,
+      "question": "Which keyword defines a function in Python?",
+      "options": [
+        "define",
+        "def",
+        "function",
+        "func"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 20,
+      "question": "What is the output of print(type(3))?",
+      "options": [
+        "<class 'float'>",
+        "number",
+        "int",
+        "<class 'int'>"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 21,
+      "question": "Which operator is used for multiplication?",
+      "options": [
+        ".",
+        "X",
+        "*",
+        "x"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 22,
+      "question": "What is the output of print(4 > 2)?",
+      "options": [
+        "True",
+        "4",
+        "False",
+        "Error"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 23,
+      "question": "Which value represents 'no value' in Python?",
+      "options": [
+        "0",
+        "''",
+        "None",
+        "Null"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 24,
+      "question": "What is the output of print(5 == 5)?",
+      "options": [
+        "Error",
+        "True",
+        "False",
+        "5"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 25,
+      "question": "What is the output of print(float(3))?",
+      "options": [
+        "Error",
+        "3.0",
+        "3",
+        "'3'"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 26,
+      "question": "In a flowchart, which shape represents Start or End?",
+      "options": [
+        "Rectangle",
+        "Diamond",
+        "Oval",
+        "Arrow"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 27,
+      "question": "In a flowchart, which shape represents a decision?",
+      "options": [
+        "Circle",
+        "Diamond",
+        "Oval",
+        "Rectangle"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 28,
+      "question": "In a flowchart, which shape represents a process step?",
+      "options": [
+        "Diamond",
+        "Oval",
+        "Arrow",
+        "Rectangle"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 29,
+      "question": "In a flowchart, which shape represents input or output?",
+      "options": [
+        "Rectangle",
+        "Oval",
+        "Parallelogram",
+        "Diamond"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 30,
+      "question": "What is an algorithm?",
+      "options": [
+        "A programming language",
+        "A step-by-step procedure to solve a problem",
+        "A type of variable",
+        "A flowchart shape"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 31,
+      "question": "In a flowchart, what do arrows show?",
+      "options": [
+        "The flow of control",
+        "Variables",
+        "Comments",
+        "Errors"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 32,
+      "question": "What is a flowchart?",
+      "options": [
+        "A loop",
+        "A data type",
+        "A Python keyword",
+        "A graphical representation of an algorithm"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 33,
+      "question": "Which comes first when solving a problem?",
+      "options": [
+        "Testing",
+        "Deleting code",
+        "Designing the algorithm",
+        "Writing final code"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 34,
+      "question": "Which keyword starts a conditional statement?",
+      "options": [
+        "when",
+        "cond",
+        "if",
+        "check"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 35,
+      "question": "Which keyword runs when an if condition is False?",
+      "options": [
+        "then",
+        "else",
+        "otherwise",
+        "elif"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 36,
+      "question": "Which keyword tests another condition after if?",
+      "options": [
+        "elseif",
+        "else if",
+        "elsif",
+        "elif"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 37,
+      "question": "Which loop repeats a fixed number of times over a sequence?",
+      "options": [
+        "repeat",
+        "for",
+        "while",
+        "loop"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 38,
+      "question": "Which loop repeats while a condition is True?",
+      "options": [
+        "while",
+        "until",
+        "for",
+        "do"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 39,
+      "question": "What does range(5) produce?",
+      "options": [
+        "Numbers 1 to 5",
+        "Numbers 0 to 5",
+        "The number 5",
+        "Numbers 0 to 4"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 40,
+      "question": "Which keyword exits a loop immediately?",
+      "options": [
+        "end",
+        "break",
+        "exit",
+        "stop"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 41,
+      "question": "Which keyword skips to the next loop iteration?",
+      "options": [
+        "pass",
+        "skip",
+        "next",
+        "continue"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 42,
+      "question": "What does Python use to define a block of code?",
+      "options": [
+        "Indentation",
+        "Curly braces {}",
+        "Parentheses",
+        "Semicolons"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 43,
+      "question": "What is the output of print(list(range(3)))?",
+      "options": [
+        "[0, 1, 2]",
+        "[3]",
+        "[0, 1, 2, 3]",
+        "[1, 2, 3]"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 44,
+      "question": "Which brackets create a list?",
+      "options": [
+        "( )",
+        "[ ]",
+        "< >",
+        "{ }"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 45,
+      "question": "Which brackets create a dictionary?",
+      "options": [
+        "( )",
+        "{ }",
+        "< >",
+        "[ ]"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 46,
+      "question": "Which brackets create a tuple?",
+      "options": [
+        "< >",
+        "( )",
+        "{ }",
+        "[ ]"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 47,
+      "question": "Is a list mutable or immutable?",
+      "options": [
+        "Neither",
+        "Mutable",
+        "Both",
+        "Immutable"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 48,
+      "question": "Is a tuple mutable or immutable?",
+      "options": [
+        "Both",
+        "Immutable",
+        "Mutable",
+        "Neither"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 49,
+      "question": "Which function returns the number of items in a list?",
+      "options": [
+        "size()",
+        "count()",
+        "len()",
+        "length()"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 50,
+      "question": "Which method adds an item to the end of a list?",
+      "options": [
+        "insert()",
+        "add()",
+        "push()",
+        "append()"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 51,
+      "question": "What is the index of the first item in a list?",
+      "options": [
+        "0",
+        "None",
+        "-1",
+        "1"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 52,
+      "question": "What is the output of print([10, 20, 30][-1])?",
+      "options": [
+        "30",
+        "Error",
+        "10",
+        "20"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 53,
+      "question": "How do you get the value for key 'a' in dictionary d?",
+      "options": [
+        "d.a",
+        "d['a']",
+        "d->a",
+        "d(a)"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 54,
+      "question": "What kind of items does a set store?",
+      "options": [
+        "Sorted items",
+        "Duplicate items",
+        "Only numbers",
+        "Unique items"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 55,
+      "question": "Is a string mutable or immutable?",
+      "options": [
+        "Mutable",
+        "Immutable",
+        "Both",
+        "Depends"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 56,
+      "question": "What is the output of print('Python'[0])?",
+      "options": [
+        "y",
+        "n",
+        "P",
+        "Python"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 57,
+      "question": "What is the output of print([1, 2, 3, 4][1:3])?",
+      "options": [
+        "[2, 3, 4]",
+        "[1, 2]",
+        "[1, 2, 3]",
+        "[2, 3]"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 58,
+      "question": "Which operator checks if an item is in a list?",
+      "options": [
+        "exists",
+        "in",
+        "has",
+        "contains"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 59,
+      "question": "What is the output of print(len('hello'))?",
+      "options": [
+        "4",
+        "6",
+        "Error",
+        "5"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 60,
+      "question": "Which function returns the largest value?",
+      "options": [
+        "high()",
+        "max()",
+        "big()",
+        "top()"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 61,
+      "question": "Which function returns the smallest value?",
+      "options": [
+        "low()",
+        "least()",
+        "small()",
+        "min()"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 62,
+      "question": "What is the output of print(sum([1, 2, 3]))?",
+      "options": [
+        "[1,2,3]",
+        "6",
+        "123",
+        "Error"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 63,
+      "question": "Which method converts a string to uppercase?",
+      "options": [
+        "toUpper()",
+        "uppercase()",
+        "caps()",
+        "upper()"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 64,
+      "question": "What is the output of print('abc'.upper())?",
+      "options": [
+        "ABC",
+        "abc",
+        "Error",
+        "Abc"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 65,
+      "question": "Which method removes spaces from both ends of a string?",
+      "options": [
+        "trim()",
+        "cut()",
+        "clean()",
+        "strip()"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 66,
+      "question": "What is the output of print(sorted([3, 1, 2]))?",
+      "options": [
+        "[1, 3, 2]",
+        "[3, 2, 1]",
+        "[1, 2, 3]",
+        "Error"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 67,
+      "question": "What is the output of print(('a', 'b', 'c')[1])?",
+      "options": [
+        "a",
+        "Error",
+        "b",
+        "c"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 68,
+      "question": "Which keyword returns a value from a function?",
+      "options": [
+        "send",
+        "output",
+        "give",
+        "return"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 69,
+      "question": "How do you call a function named greet?",
+      "options": [
+        "call greet",
+        "run greet",
+        "greet[]",
+        "greet()"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 70,
+      "question": "Which of these is a built-in function?",
+      "options": [
+        "write()",
+        "print()",
+        "show()",
+        "display()"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 71,
+      "question": "What does a function return if it has no return statement?",
+      "options": [
+        "''",
+        "0",
+        "None",
+        "Error"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 72,
+      "question": "What are values passed into a function called?",
+      "options": [
+        "Loops",
+        "Blocks",
+        "Returns",
+        "Arguments"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 73,
+      "question": "Which built-in function returns the absolute value?",
+      "options": [
+        "mod()",
+        "abs()",
+        "absolute()",
+        "pos()"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 74,
+      "question": "What is the output of: def f(): return 5\\nprint(f())?",
+      "options": [
+        "None",
+        "f",
+        "Error",
+        "5"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 75,
+      "question": "Which function is used to open a file?",
+      "options": [
+        "load()",
+        "read()",
+        "file()",
+        "open()"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 76,
+      "question": "Which keyword is used to import a module?",
+      "options": [
+        "import",
+        "use",
+        "include",
+        "require"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 77,
+      "question": "Which file mode opens a file for reading?",
+      "options": [
+        "'a'",
+        "'r'",
+        "'w'",
+        "'x'"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 78,
+      "question": "Which file mode opens a file for writing?",
+      "options": [
+        "'a'",
+        "'read'",
+        "'r'",
+        "'w'"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 79,
+      "question": "Which module provides mathematical functions like sqrt?",
+      "options": [
+        "maths",
+        "number",
+        "math",
+        "calc"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 80,
+      "question": "What does a Python module contain?",
+      "options": [
+        "Only loops",
+        "Only comments",
+        "Only data",
+        "Reusable code (functions, variables)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 81,
+      "question": "Which method reads the entire contents of a file?",
+      "options": [
+        "load()",
+        "readall()",
+        "read()",
+        "get()"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 82,
+      "question": "What is NumPy mainly used for?",
+      "options": [
+        "Building websites",
+        "Playing audio",
+        "Working with arrays and numerical data",
+        "Editing images only"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 83,
+      "question": "What is the common way to import NumPy?",
+      "options": [
+        "import numpy as np",
+        "from numpy",
+        "include numpy",
+        "import np"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 84,
+      "question": "What is Pandas mainly used for?",
+      "options": [
+        "Operating systems",
+        "3D gaming",
+        "Data analysis and handling",
+        "Networking"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 85,
+      "question": "What is the common way to import Pandas?",
+      "options": [
+        "import pandas as pd",
+        "import pd",
+        "from pandas",
+        "include pandas"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 86,
+      "question": "Which function creates a NumPy array?",
+      "options": [
+        "np.array()",
+        "np.new()",
+        "np.make()",
+        "np.list()"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 87,
+      "question": "What is the main data structure in NumPy?",
+      "options": [
+        "DataFrame",
+        "tuple",
+        "ndarray",
+        "list"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 88,
+      "question": "What is a 2D labelled data structure in Pandas called?",
+      "options": [
+        "DataFrame",
+        "Series",
+        "Matrix",
+        "Array"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 89,
+      "question": "What is a 1D labelled data structure in Pandas called?",
+      "options": [
+        "List",
+        "Array",
+        "Series",
+        "DataFrame"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 90,
+      "question": "What is the output of: import numpy as np; print(np.array([1, 2, 3]))?",
+      "options": [
+        "(1, 2, 3)",
+        "[1 2 3]",
+        "[1, 2, 3]",
+        "Error"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 91,
+      "question": "Which NumPy function creates an array of zeros?",
+      "options": [
+        "np.zero()",
+        "np.nulls()",
+        "np.empty0()",
+        "np.zeros()"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 92,
+      "question": "What is the output of print(3 * 2)?",
+      "options": [
+        "9",
+        "32",
+        "5",
+        "6"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 93,
+      "question": "What is the output of print(10 - 4)?",
+      "options": [
+        "10",
+        "14",
+        "6",
+        "4"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 94,
+      "question": "Which of these is a Boolean value?",
+      "options": [
+        "True",
+        "1.5",
+        "'yes'",
+        "[1]"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 95,
+      "question": "What is the output of print(bool(0))?",
+      "options": [
+        "False",
+        "True",
+        "None",
+        "0"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 96,
+      "question": "What is the output of print('5' + '5')?",
+      "options": [
+        "10",
+        "Error",
+        "55",
+        "25"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 97,
+      "question": "Which method adds a key-value pair? d['x'] = 1 is...",
+      "options": [
+        "Invalid",
+        "Valid",
+        "Only for sets",
+        "Only for lists"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 98,
+      "question": "What is the output of print(min(5, 2, 8))?",
+      "options": [
+        "2",
+        "5",
+        "0",
+        "8"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 99,
+      "question": "What is the output of print(max([4, 9, 1]))?",
+      "options": [
+        "4",
+        "9",
+        "14",
+        "1"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 100,
+      "question": "What does the int('7') expression return?",
+      "options": [
+        "7",
+        "7.0",
+        "Error",
+        "'7'"
+      ],
+      "answer": 0
+    }
+  ]
+}

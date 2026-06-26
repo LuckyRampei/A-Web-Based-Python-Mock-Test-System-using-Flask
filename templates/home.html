@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Python Mock Test{% endblock %}
+
+{% block content %}
+<div class="home-banner">Python Mock Test</div>
+
+<div class="container">
+  <div class="test-grid">
+    {% for t in tests %}
+    <div class="test-card">
+      <div class="ribbon">Mock Test</div>
+      <div class="head">{{ t.title }}</div>
+      <div class="mcq-badge">{{ t.total_questions }} MCQ</div>
+      <div class="body">
+        <div class="row">
+          <span class="label">Time:</span>
+          <span class="val">{{ t.time_minutes }} Minutes</span>
+        </div>
+        <div class="cta-wrap">
+          <a href="{{ url_for('instructions', test_id=t.id) }}" class="btn btn-red">Click here</a>
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}
